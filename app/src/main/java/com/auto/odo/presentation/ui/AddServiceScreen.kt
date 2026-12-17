@@ -76,7 +76,7 @@ fun AddServiceScreenContent(
     var showDatePicker by remember { mutableStateOf(false) }
     var showDropdownMenu by remember { mutableStateOf(false) }
 
-    val serviceTypes = listOf("Oil Change", "Tyres", "Battery", "Brakes", "Filters", "Other")
+    val serviceTypes = listOf("Periodic Service", "Oil Change", "Tyres", "Battery", "Brakes", "Filters", "Other")
 
     Scaffold(
         modifier = if (autoHideTitleBar) Modifier.nestedScroll(scrollBehavior.nestedScrollConnection) else Modifier,
